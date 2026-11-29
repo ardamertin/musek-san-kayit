@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MÜSEK | Şan Kursu GSB Ön Kayıt & Seçme Formu</title>
+  <title>MÜSEK | Şan Kursu Ön Kayıt & Seçme Formu</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -27,16 +27,13 @@
 </head>
 <body class="antialiased selection:bg-indigo-500 selection:text-white pb-16">
 
-  <!-- Üst Bilgi Barı (Header) -->
+  <!-- Üst Bilgi Barı -->
   <header class="border-b border-slate-800/80 bg-slate-950/60 backdrop-blur-md sticky top-0 z-50">
     <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <!-- Güncellenen Kulüp Logosu (image_6.png) -->
         <img src="https://i.imgur.com/rN5V9aB.png" alt="MÜSEK Logo" class="w-12 h-12 object-contain bg-white rounded-full p-0.5 border border-slate-700 shadow-md shadow-indigo-500/10" />
         <div>
-          <h1 class="font-bold text-base tracking-tight text-white flex items-center gap-1.5">
-            MÜSEK
-          </h1>
+          <h1 class="font-bold text-base tracking-tight text-white">MÜSEK</h1>
           <p class="text-[10px] sm:text-xs text-slate-400">Marmara Üniversitesi Müzik ve Sosyal Etkinlikler Kulübü</p>
         </div>
       </div>
@@ -58,25 +55,19 @@
         Şan Kursu <span class="gradient-text">Ön Kayıt & Seçme</span> Başvurusu
       </h2>
       <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-        Okulumuzdaki <strong>Genç Ofis</strong> bünyesinde açılacak Şan kursumuzun resmi onay alabilmesi ve yapılacak <strong>seçmelere katılabilmeniz için</strong> önce GSB sisteminden ön kayıt yapmanız, ardından aşağıdaki takip formunu doldurmanız zorunludur.
+        Okulumuzdaki <strong>Genç Ofis</strong> bünyesinde açılacak Şan kursumuzun resmi onay alabilmesi ve yapılacak <strong>seçmelere katılabilmeniz için</strong> önce GSB sisteminden ön kayıt yapmanız, ardından aşağıdaki başvuru formunu doldurmanız zorunludur.
       </p>
 
-      <!-- Özet Bilgi Kutuları -->
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6">
-        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-3.5">
-          <div class="text-xs text-slate-400 mb-1">📅 Ders Günleri & Yer</div>
-          <div class="text-sm font-bold text-white">Cumartesi & Pazar</div>
-          <div class="text-xs text-indigo-400">Okul İçi Genç Ofis</div>
-        </div>
-        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-3.5">
-          <div class="text-xs text-slate-400 mb-1">👥 Sınıf Kontenjanı</div>
-          <div class="text-sm font-bold text-white">Her Grup 8 Kişilik</div>
-          <div class="text-xs text-amber-400">Boş kontenjanı seçin</div>
-        </div>
-        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-3.5">
-          <div class="text-xs text-slate-400 mb-1">🎯 Katılım Şartı</div>
-          <div class="text-sm font-bold text-white">Seçme Zorunlu</div>
-          <div class="text-xs text-emerald-400">GSB kaydı şarttır</div>
+      <!-- Özet Bilgi Kutusu -->
+      <div class="mt-6">
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-4 flex items-center justify-between">
+          <div>
+            <div class="text-xs text-slate-400 mb-0.5">🎯 Katılım Şartı & Yer</div>
+            <div class="text-sm sm:text-base font-bold text-white">Okul İçi Genç Ofis — Seçme Zorunlu</div>
+          </div>
+          <span class="text-xs font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1.5 rounded-lg">
+            GSB Kaydı Şarttır
+          </span>
         </div>
       </div>
     </section>
@@ -85,7 +76,7 @@
     <section class="glass-card rounded-2xl p-6 shadow-xl">
       <div class="flex items-center justify-between mb-4">
         <h3 class="font-bold text-lg text-white flex items-center gap-2">
-          <span>📋</span> GSB Ön Kayıt Nasıl Yapılır? (5 Adım)
+          <span>📋</span> GSB Ön Kayıt Nasıl Yapılır?
         </h3>
         <span class="text-xs text-amber-300 bg-amber-500/10 border border-amber-500/30 px-2.5 py-1 rounded-md font-medium">
           Önce Bunu Yapın
@@ -114,108 +105,94 @@
         <li class="flex items-start gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-800/80">
           <span class="w-6 h-6 rounded-full bg-indigo-600 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
           <div>
-            Açılan listede altında <strong>8'den az başvuru bulunan</strong> (örneğin <em>0 başvuru, 3 başvuru</em>) kutucuklardan birini işaretleyip kaydedin. <span class="text-xs text-slate-400 block mt-0.5">(Ekrandaki tarihler temsilidir, dersler hafta sonu Genç Ofis'te yapılacaktır.)</span>
+            Açılan listede altında <strong>8'den az başvuru bulunan</strong> (örneğin <em>0 başvuru, 3 başvuru</em>) kutucuklardan birini işaretleyip kaydedin. <strong>Eğer tüm kontenjanlar 8'e ulaşmışsa istediğiniz birine başvurabilirsiniz.</strong>
+            <span class="text-xs text-slate-400 block mt-0.5">(Ekrandaki tarih ve saatler temsilidir, dersler ve seçmeler okul içindeki Genç Ofis'te yapılacaktır.)</span>
           </div>
         </li>
         <li class="flex items-start gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-800/80">
           <span class="w-6 h-6 rounded-full bg-emerald-600 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">5</span>
           <div>
-            Başvurunuz <strong>"Eğitmen Atama Bekliyor"</strong> durumuna geçince ekrandaki <strong>6 haneli başvuru numarasını</strong> aşağıdaki forma girin.
+            Başvurunuz <strong>"Eğitmen Atama Bekliyor"</strong> durumuna geçtikten sonra aşağıdaki formu doldurup resmi başvurunuzu onaylayın.
           </div>
         </li>
       </ol>
     </section>
 
-    <!-- Kayıt Formu -->
+    <!-- Öğrenci Bilgi Formu -->
     <section class="glass-card rounded-2xl p-6 sm:p-8 shadow-2xl">
-      <h3 class="font-bold text-xl text-white mb-1">✍️ MÜSEK Başvuru Takip Formu</h3>
-      <p class="text-xs text-slate-400 mb-6">Bilgileriniz doğrudan kulüp yönetim listesine aktarılır.</p>
+      <h3 class="font-bold text-xl text-white mb-1">✍️ Öğrenci Başvuru Formu</h3>
+      <p class="text-xs text-slate-400 mb-6">Seçme bilgilendirmeleri ve kulüp kaydı için bilgilerinizi eksiksiz doldurun.</p>
 
       <form id="kayitFormu" class="space-y-4">
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Ad Soyad *</label>
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">İsim Soyisim *</label>
             <input type="text" id="adSoyad" required placeholder="Örn: Arda Mert İnce"
               class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition" />
           </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Öğrenci No / Bölüm *</label>
-            <input type="text" id="ogrenciNoBolum" required placeholder="Örn: 363425012 - Yapay Zeka Op."
-              class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition" />
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
             <label class="block text-xs font-semibold text-slate-300 mb-1.5">Telefon Numarası (WhatsApp) *</label>
             <input type="tel" id="telefon" required placeholder="05XX XXX XX XX"
               class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition" />
           </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">E-posta Adresi (Mail) *</label>
+          <input type="email" id="email" required placeholder="ornek@marun.edu.tr veya gmail.com"
+            class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1.5">GSB 6 Haneli Başvuru No *</label>
-            <input type="text" id="gsbBasvuruNo" required placeholder="Örn: 397547 (Henüz yapmadıysanız 0 yazın)"
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Bölüm *</label>
+            <input type="text" id="bolum" required placeholder="Örn: Yapay Zeka Operatörlüğü"
               class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition" />
           </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1.5">GSB Başvuru Durumu *</label>
-            <select id="gsbDurum" required
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Sınıf *</label>
+            <select id="sinif" required
               class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500 transition">
-              <option value="Eğitmen Atama Bekliyor">✅ Eğitmen Atama Bekliyor (Tamamlandı)</option>
-              <option value="Henüz Yapmadı">⏳ Henüz Yapmadım (Bugün Yapacağım)</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Başvurulan Program *</label>
-            <select id="program" required
-              class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500 transition">
-              <option value="Makam ve Ses Eğitim Atölyesi (Yeni)">🎤 Makam ve Ses Eğitim Atölyesi (Yeni)</option>
-              <option value="Her İkisi">🎤🎸 Makam ve Ses + Gitar Başlangıç (Destek)</option>
-              <option value="Gitar Başlangıç Seviyesi (Yeni)">🎸 Sadece Gitar Başlangıç Seviyesi</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1.5">GSB'de Seçtiğiniz Kontenjan Grubu *</label>
-            <select id="grup" required
-              class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500 transition">
-              <option value="Grup 1 (8 Kişilik)">1. Kutu / Grup 1 (8 Kişilik)</option>
-              <option value="Grup 2 (8 Kişilik)">2. Kutu / Grup 2 (8 Kişilik)</option>
-              <option value="Grup 3 (8 Kişilik)">3. Kutu / Grup 3 (8 Kişilik)</option>
-              <option value="Grup 4 (8 Kişilik)">4. Kutu / Grup 4 (8 Kişilik)</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Seçmelere Katılım Durumu *</label>
-            <select id="secmeKatilim" required
-              class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500 transition">
-              <option value="Katılacak">Evet, seçmelere katılacağım</option>
-              <option value="Mazeretli">Mazeretim var (Not kısmında belirttim)</option>
+              <option value="" disabled selected>Sınıfınızı seçiniz</option>
+              <option value="Hazırlık">Hazırlık</option>
+              <option value="1. Sınıf">1. Sınıf</option>
+              <option value="2. Sınıf">2. Sınıf</option>
+              <option value="3. Sınıf">3. Sınıf</option>
+              <option value="4. Sınıf">4. Sınıf</option>
+              <option value="Yüksek Lisans / Doktora">Yüksek Lisans / Doktora</option>
             </select>
           </div>
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-1.5">Eklemek İstediğiniz Not (Opsiyonel)</label>
-          <input type="text" id="notlar" placeholder="Varsa ses aralığınız, enstrüman deneyiminiz veya mazeretiniz..."
+          <label class="block text-xs font-semibold text-slate-300 mb-1.5">Notunuz (Opsiyonel)</label>
+          <input type="text" id="notlar" placeholder="Varsa ses aralığınız, enstrüman deneyiminiz veya eklemek istedikleriniz..."
             class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition" />
+        </div>
+
+        <!-- GSB Resmi Başvuru Onay Kutusu -->
+        <div class="bg-indigo-950/50 border border-indigo-500/30 rounded-xl p-4">
+          <label class="flex items-start gap-3 cursor-pointer select-none">
+            <input type="checkbox" id="gsbOnay" required
+              class="mt-0.5 w-5 h-5 rounded border-slate-600 text-indigo-600 focus:ring-indigo-500 bg-slate-900 cursor-pointer shrink-0" />
+            <span class="text-xs sm:text-sm text-slate-200 leading-snug">
+              <strong>GSB Edu (edu.gsb.gov.tr) üzerinden resmi başvurumu tamamladım.</strong>
+              <span class="block text-xs text-slate-400 mt-0.5">Seçmelere katılabilmek için resmi ön kaydımı tamamladığımı beyan ederim.</span>
+            </span>
+          </label>
         </div>
 
         <button type="submit" id="submitBtn"
           class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-bold text-sm shadow-lg shadow-indigo-600/30 transition transform active:scale-[0.99] cursor-pointer">
-          Kaydı Tamamla ve Listeye Gönder 🚀
+          Başvuruyu Tamamla 🚀
         </button>
       </form>
 
       <!-- Başarı Mesajı -->
       <div id="basariMesaji" class="hidden mt-6 p-5 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-center space-y-2">
         <div class="text-2xl">🎉</div>
-        <h4 class="font-bold text-emerald-300 text-base">Kaydınız Başarıyla Alındı!</h4>
-        <p class="text-xs text-slate-300">Bilgileriniz MÜSEK Şan Kursu takip listesine işlendi. Seçme tarihi ve saati WhatsApp grubundan duyurulacaktır.</p>
+        <h4 class="font-bold text-emerald-300 text-base">Başvurunuz Başarıyla Alındı!</h4>
+        <p class="text-xs text-slate-300">Bilgileriniz MÜSEK Şan Kursu listesine kaydedildi. Seçme tarihi ve saati WhatsApp grubundan duyurulacaktır.</p>
       </div>
     </section>
 
@@ -232,13 +209,11 @@
 
       const payload = {
         adSoyad: document.getElementById("adSoyad").value,
-        ogrenciNoBolum: document.getElementById("ogrenciNoBolum").value,
         telefon: document.getElementById("telefon").value,
-        gsbDurum: document.getElementById("gsbDurum").value,
-        gsbBasvuruNo: document.getElementById("gsbBasvuruNo").value,
-        program: document.getElementById("program").value,
-        grup: document.getElementById("grup").value,
-        secmeKatilim: document.getElementById("secmeKatilim").value,
+        email: document.getElementById("email").value,
+        bolum: document.getElementById("bolum").value,
+        sinif: document.getElementById("sinif").value,
+        gsbOnay: document.getElementById("gsbOnay").checked ? "Evet (Tamamlandı)" : "Hayır",
         notlar: document.getElementById("notlar").value
       };
 
@@ -255,7 +230,7 @@
       .catch(err => {
         alert("Bir hata oluştu, lütfen tekrar deneyin.");
         btn.disabled = false;
-        btn.innerText = "Kaydı Tamamla ve Listeye Gönder 🚀";
+        btn.innerText = "Başvuruyu Tamamla 🚀";
       });
     });
   </script>
